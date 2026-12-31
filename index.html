@@ -37,7 +37,7 @@
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{overflow-anchor:none;scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 body{
   margin:0;background:var(--bg);color:var(--ink);
@@ -470,13 +470,17 @@ header .band p.lede{color:#fff}
 
 <script>
 var L={copy:"Copy",copied:"Copied",select:"Select it"};
-function openHash(){var el=location.hash&&document.getElementById(location.hash.slice(1));if(el&&el.tagName==='DETAILS'){el.open=true;el.scrollIntoView();}}
+/* only one section is open at a time */
+function closeOthers(d){document.querySelectorAll('details[open]').forEach(function(o){if(o!==d){o.open=false;var v=o.querySelector('video');if(v)v.pause();}});}
+function openHash(){var el=location.hash&&document.getElementById(location.hash.slice(1));if(el&&el.tagName==='DETAILS'){closeOthers(el);el.open=true;el.scrollIntoView();}}
 window.addEventListener('hashchange',openHash);openHash();window.addEventListener('load',openHash);
 /* opening a section puts its link in the address bar, so it can be copied and shared */
 function langHash(){document.querySelectorAll('.langs a').forEach(function(a){a.href=a.getAttribute('href').split('#')[0]+location.hash;});}
 document.querySelectorAll('details[id] > summary').forEach(function(s){
   s.addEventListener('click',function(){
-    var d=s.parentNode,h='#'+d.id;
+    var d=s.parentNode,h='#'+d.id,y=s.getBoundingClientRect().top;
+    if(!d.open){closeOthers(d);window.scrollBy({top:s.getBoundingClientRect().top-y,behavior:'instant'});}
+    else{var v=d.querySelector('video');if(v)v.pause();}
     try{
       if(!d.open)history.replaceState(null,'',h);
       else if(location.hash===h)history.replaceState(null,'',location.pathname+location.search);
