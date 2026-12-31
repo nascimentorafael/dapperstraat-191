@@ -72,7 +72,7 @@ header .plate{position:relative;margin:6px 0 0}
 .plate .district{display:block;font:400 clamp(14px, 4vw, 20px)/1.2 "Fira Sans",sans-serif;letter-spacing:.6px;margin-top:5px}
 .street{font:500 15px/1.3 "Fira Sans",sans-serif;color:var(--muted);margin:14px 0 4px}
 header h1{font:italic 700 42px/1.1 "Faustina",Georgia,serif;margin-top:20px}
-footer p.bye{font:italic 700 26px/1.2 "Faustina",Georgia,serif;color:var(--ink);margin-top:14px;margin-bottom:56px}
+footer.end p.bye{font:italic 700 32px/1.2 "Faustina",Georgia,serif;margin:18px 0 0}
 header p.lede{color:var(--muted);margin:10px 0 0;max-width:34em}
 
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 0}
@@ -191,8 +191,8 @@ details.getting[open] .ghint{display:none}
 .cbody .group{margin:16px 0 0}
 .cbody .group h4{font:700 17px/1.2 "Fira Sans",sans-serif;margin:0 0 4px}
 
-footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
-footer p{margin:6px 0}
+footer.end{background:var(--enamel);color:var(--enamel-ink);margin-top:48px;padding:36px 0 48px;font-size:16px}
+footer.end p{margin:0;text-wrap:balance}
 </style>
 </head>
 <body>
@@ -448,10 +448,10 @@ footer p{margin:6px 0}
 
 </main>
 
-<footer class="wrap">
+<footer class="end"><div class="wrap">
   <p>Questions during your stay? Send me a message in the Airbnb chat, I’m happy to help.</p>
   <p class="bye">Enjoy Amsterdam!<br>Rafa</p>
-</footer>
+</div></footer>
 
 <script>
 var L={copy:"Copy",copied:"Copied",select:"Select it"};
