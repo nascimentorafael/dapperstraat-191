@@ -47,12 +47,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 
 /* ---------- hero: the house-number plate ---------- */
 header.wrap{padding-top:16px;padding-bottom:28px}
-.hero{border-radius:18px;overflow:hidden;line-height:0}
-.hero img{display:block;width:100%;height:auto;aspect-ratio:1023/557;object-fit:cover}
-header .plate{position:relative;margin:-26px 0 0 14px}
-.hero-wrap{position:relative}
-@media (max-width:699px){.hero-wrap{display:flex;flex-direction:column}.hero-wrap .langs{position:static;order:-1;align-self:flex-end;margin:0 0 8px;box-shadow:none;background:var(--card,#fff)}}
-.langs{position:absolute;top:10px;right:10px;display:flex;gap:2px;padding:3px;border-radius:999px;
+header .plate{position:relative;margin:6px 0 0}
+
+.hero-wrap{display:flex;justify-content:flex-end;margin:0 0 8px}
+.langs{display:flex;gap:2px;padding:3px;border-radius:999px;
   background:rgba(255,255,255,.88);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 .langs a{font:700 13px/1 "Atkinson Hyperlegible",sans-serif;letter-spacing:.5px;text-decoration:none;color:#1c2626;
   padding:7px 9px;border-radius:999px;min-width:34px;text-align:center}
@@ -189,7 +187,6 @@ footer p{margin:6px 0}
 
 <header class="wrap">
   <div class="hero-wrap">
-    <div class="hero"><img src="dappermarkt.jpg" width="1023" height="557" alt="Der Dappermarkt, der Straßenmarkt direkt vor der Tür" fetchpriority="high"></div>
     <nav class="langs" aria-label="Sprache"><a href="index.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="fr.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a><a href="pt.html" hreflang="pt" lang="pt" title="Português" aria-label="Português">PT</a><a href="de.html" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch" aria-current="true">DE</a></nav>
   </div>
   <div class="plate"><span class="inner"><span class="name">Dapperstraat 191</span><span class="district">Amsterdam Oost</span></span></div>
@@ -201,7 +198,8 @@ footer p{margin:6px 0}
     <div class="fact"><small>Check-out bis</small><b>13:00</b></div>
     <div class="fact wide" id="getting-in">
       <small>Ankunft und Schlüssel</small>
-      <p style="margin:3px 0 0;font-size:16px;line-height:1.45">Jemand empfängt Sie zur vereinbarten Zeit mit den Schlüsseln. Meistens bin ich es oder jemand aus meinem Freundeskreis. Klingeln Sie bei Ihrer Ankunft. Sie verspäten sich? Schreiben Sie mir.</p>
+      <p style="margin:3px 0 0;font-size:18px;font-weight:700;line-height:1.35">Klingeln Sie bei Ihrer Ankunft. Jemand empfängt Sie zur vereinbarten Zeit mit den Schlüsseln.</p>
+      <p style="margin:6px 0 0;font-size:15px;line-height:1.4">Meistens bin ich es oder jemand aus meinem Freundeskreis. Sie verspäten sich? Schreiben Sie mir.</p>
     </div>
     <details class="fact wide getting" id="getting-here">
       <summary><span><small>Adresse und Anreise</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Eingang und Anreise</span></span></summary>
