@@ -150,10 +150,12 @@ details.getting{padding:0}
 details.getting > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
 details.getting > summary::-webkit-details-marker{display:none}
 details.getting > summary > span{flex:1;min-width:0}
-details.getting > summary::after{content:"+";flex:0 0 auto;font:400 34px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:28px;text-align:center}
+details.getting > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 details.getting[open] > summary::after{content:"–"}
 details.getting .addrline{font:700 18px/1.25 "Bricolage Grotesque",sans-serif;margin:2px 0 3px;color:var(--ink)}
-details.getting .ghint{display:block;color:var(--muted);font-size:15px;line-height:1.35}
+details.getting .ghint{flex:0 0 auto;font:700 15px "Atkinson Hyperlegible",sans-serif;cursor:pointer;
+  background:var(--awning);color:#1c2626;border:0;border-radius:10px;padding:10px 14px;min-width:92px;display:inline-flex;align-items:center;margin-top:10px}
+details.getting[open] .ghint{display:none}
 .gbody{border-top:1px solid var(--line);padding:14px 16px 12px}
 .mapsbtn{display:block;text-align:center;background:var(--enamel);color:#fff !important;text-decoration:none;font-weight:700;
   border-radius:10px;padding:11px 14px}
@@ -192,13 +194,18 @@ footer p{margin:6px 0}
   </div>
   <div class="plate"><span class="inner"><span class="name">Dapperstraat 191</span><span class="district">Amsterdam Oost</span></span></div>
   <h1>Willkommen zu Hause</h1>
-  <p class="lede">Ich hoffe, meine Wohnung gefällt Ihnen. Fühlen Sie sich wie zu Hause und öffnen Sie ruhig jeden Schrank: Es gibt keine Geheimnisse. Mi casa es tu casa für die Zeit Ihres Aufenthalts!</p>
+  <p class="lede">Ich hoffe, meine Wohnung gefällt Ihnen. Fühlen Sie sich wie zu Hause. Mi casa es tu casa für die Zeit Ihres Aufenthalts!</p>
 
   <div class="facts">
     <div class="fact"><small>Check-in ab</small><b>14:00</b></div>
     <div class="fact"><small>Check-out bis</small><b>13:00</b></div>
+    <div class="fact wide" id="getting-in">
+      <small>Ankunft und Schlüssel</small>
+      <b class="addrline">Jemand empfängt Sie mit den Schlüsseln</b>
+      <p style="margin:6px 0 0">Meistens bin ich es oder jemand aus meinem Freundeskreis. Klingeln Sie bei Ihrer Ankunft: Wir lassen Sie herein und zeigen Ihnen die Wohnung. Der Check-in ist ab 14:00 Uhr oder zu der Zeit, die wir im Chat vereinbart haben. Sie verspäten sich? Schreiben Sie mir.</p>
+    </div>
     <details class="fact wide getting" id="getting-here">
-      <summary><span><small>Adresse und Anreise</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Tippen Sie für den Eingang, den Weg vom Flughafen und die Rückfahrt.</span></span></summary>
+      <summary><span><small>Adresse und Anreise</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Eingang und Anreise</span></span></summary>
       <div class="gbody">
         <a class="mapsbtn" href="https://maps.google.com/?q=Dapperstraat+191%2C+1093+BS+Amsterdam" target="_blank" rel="noopener">In Google Maps öffnen</a>
         <p class="hood">Das Viertel heißt Dapperbuurt und liegt in Amsterdam-Oost (Osten).</p>
@@ -267,7 +274,7 @@ footer p{margin:6px 0}
     <details><summary>Licht im Bad</summary><div class="body"><ul><li>Ein typisch alter niederländischer Zugschalter. Die Schnur hängt rechts, wenn Sie das Bad betreten: einmal ziehen zum Ein- oder Ausschalten.</li></ul></div></details>
     <details><summary>Handtücher und Bettwäsche</summary><div class="body"><ul><li>Ihre Handtücher liegen auf dem Doppelbett. Weitere Handtücher sind im Bad unter dem Waschbecken.</li><li>Zusätzliche Kissen und Bettwäsche finden Sie im Stauraum des Sofas.</li></ul></div></details>
     <details><summary>Schlafsofa und Luftmatratze</summary><div class="body"><ul><li>Das Sofa lässt sich zum Bett ausziehen. <b>Fragen Sie mich auf WhatsApp nach einem Video</b>, wie das geht.</li><li>Für 3 oder 4 Personen gibt es außerdem eine Luftmatratze im Stauraum des Sofas. Einstecken, und sie ist in wenigen Minuten aufgepumpt. Das Ablassen funktioniert genauso.</li><li>Bitte legen Sie die Matratze am letzten Tag so und dorthin zurück, wie Sie sie vorgefunden haben.</li></ul></div></details>
-    <details><summary>Heizung</summary><div class="body"><ul><li>Die Heizung stellt sich automatisch tagsüber auf 19 °C und nachts auf 15 °C.</li><li>Ist Ihnen kalt? Im Schrank liegt eine zusätzliche Decke, und eine Schicht mehr unter dem Pullover hilft viel.</li><li>Für schnellere Wärme drehen Sie am Rad des Thermostats an der Küchenwand. Die Temperatur steigt für eine Stunde und stellt sich danach von selbst zurück.</li></ul></div></details>
+    <details><summary>Heizung und Heizkörper</summary><div class="body"><ul><li>Die Heizkörper werden über das Thermostat an der Wohnzimmerwand gesteuert. Sie haben auch eigene Regler, aber die brauchen Sie nicht zu verstellen.</li><li>Das Programm hält die Wohnung den ganzen Tag auf 19 °C und senkt die Temperatur nach Mitternacht auf 15 °C.</li><li><strong>Ist Ihnen kalt?</strong> Drehen Sie das Rad am Thermostat höher. Es bleibt einige Stunden wärmer, danach läuft wieder das Programm. Sie können es jederzeit erneut höher drehen.</li><li>Im Schrank liegt auch eine zusätzliche Decke.</li><li><strong>Warum 19 °C?</strong> Heizen ist in den Niederlanden teuer, und diese Temperaturen werden hier zum Energiesparen empfohlen. Lesen Sie die <a href="https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/" target="_blank" rel="noopener">Tipps von Milieu Centraal</a>, der niederländischen Verbraucherinformation zum Energiesparen zu Hause (auf Niederländisch).</li></ul></div></details>
     <details><summary>Müll</summary><div class="body"><ul><li>Beutel voll? Bringen Sie ihn zu einem der Müllcontainer auf der Straße. Der nächste steht an der Ecke, links wenn Sie aus dem Haus kommen, mit einer Anleitung darauf.</li><li>Neue Müllbeutel sind im Küchenschrank unter der Spüle.</li></ul></div></details>
     <details><summary>Saugroboter</summary><div class="body"><ul><li>Achten Sie darauf, dass der Boden trocken und frei von Kabeln ist, und drücken Sie einmal die mittlere Taste. Er saugt und fährt danach selbst zurück zur Station.</li></ul></div></details>
     <details><summary>Pflanzen</summary><div class="body"><ul><li>Es wäre toll, wenn Sie die Pflanzen gießen: einmal pro Woche, wenn es kalt ist, und täglich, wenn es heiß ist.</li><li>Bitte seien Sie vorsichtig mit meinem großen Kaktus. Er hatte einen Unfall mit einem früheren Gast und braucht etwas Schonung.</li></ul></div></details>
@@ -277,7 +284,7 @@ footer p{margin:6px 0}
 
 <section id="rules">
   <h2>Hausregeln</h2>
-  <ul><li><strong>Rauchen in der Wohnung ist nicht erlaubt.</strong> Auf den Balkonen dürfen Sie rauchen, dort stehen Aschenbecher.</li><li><strong>Ruhezeiten</strong> sind von 22:00 bis 8:00 Uhr, also keine laute Musik in dieser Zeit.</li><li><strong>Keine Partys oder Veranstaltungen.</strong></li><li><strong>Besuch:</strong> Nur angemeldete Gäste dürfen übernachten. Sie möchten jemanden einladen? Sagen Sie mir einfach vorher Bescheid.</li><li><strong>Bruch und Verlust</strong> werden über Airbnb berechnet: zerbrochene Gläser oder Küchenutensilien zum Ladenpreis plus 20 € für meinen Weg zum Geschäft, und 80 € für einen verlorenen Schlüsselbund.</li><li><strong>Hinterlassen Sie die Wohnung so, wie Sie sie vorgefunden haben,</strong> dann freue ich mich. Bei großer Unordnung fällt eine Reinigungsgebühr von 70 € an.</li></ul>
+  <ul><li><strong>Rauchen in der Wohnung ist nicht erlaubt.</strong> Auf den Balkonen dürfen Sie rauchen, dort stehen Aschenbecher.</li><li><strong>Ruhezeiten</strong> sind von 22:00 bis 8:00 Uhr, also keine laute Musik in dieser Zeit.</li><li><strong>Keine Partys oder Veranstaltungen.</strong></li><li><strong>Maximal 4 Personen,</strong> Kinder eingeschlossen.</li><li><strong>Besuch:</strong> Nur angemeldete Gäste dürfen übernachten. Sie möchten jemanden einladen? Sagen Sie mir einfach vorher Bescheid.</li><li><strong>Bruch und Verlust</strong> werden über Airbnb berechnet: zerbrochene Gläser oder Küchenutensilien zum Ladenpreis plus 20 € für meinen Weg zum Geschäft, und 80 € für einen verlorenen Schlüsselbund.</li><li><strong>Hinterlassen Sie die Wohnung so, wie Sie sie vorgefunden haben,</strong> dann freue ich mich. Bei großer Unordnung fällt eine Reinigungsgebühr von 70 € an.</li></ul>
 </section>
 
 <section id="checkout">

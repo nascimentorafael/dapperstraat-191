@@ -150,10 +150,12 @@ details.getting{padding:0}
 details.getting > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
 details.getting > summary::-webkit-details-marker{display:none}
 details.getting > summary > span{flex:1;min-width:0}
-details.getting > summary::after{content:"+";flex:0 0 auto;font:400 34px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:28px;text-align:center}
+details.getting > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 details.getting[open] > summary::after{content:"–"}
 details.getting .addrline{font:700 18px/1.25 "Bricolage Grotesque",sans-serif;margin:2px 0 3px;color:var(--ink)}
-details.getting .ghint{display:block;color:var(--muted);font-size:15px;line-height:1.35}
+details.getting .ghint{flex:0 0 auto;font:700 15px "Atkinson Hyperlegible",sans-serif;cursor:pointer;
+  background:var(--awning);color:#1c2626;border:0;border-radius:10px;padding:10px 14px;min-width:92px;display:inline-flex;align-items:center;margin-top:10px}
+details.getting[open] .ghint{display:none}
 .gbody{border-top:1px solid var(--line);padding:14px 16px 12px}
 .mapsbtn{display:block;text-align:center;background:var(--enamel);color:#fff !important;text-decoration:none;font-weight:700;
   border-radius:10px;padding:11px 14px}
@@ -192,13 +194,18 @@ footer p{margin:6px 0}
   </div>
   <div class="plate"><span class="inner"><span class="name">Dapperstraat 191</span><span class="district">Amsterdam Oost</span></span></div>
   <h1>Bienvenue chez vous</h1>
-  <p class="lede">J’espère que mon appartement vous plaira. Faites comme chez vous et ouvrez tous les placards que vous voulez : il n’y a pas de secrets. Mi casa es tu casa pendant votre séjour !</p>
+  <p class="lede">J’espère que mon appartement vous plaira. Faites comme chez vous. Mi casa es tu casa pendant votre séjour !</p>
 
   <div class="facts">
     <div class="fact"><small>Arrivée à partir de</small><b>14:00</b></div>
     <div class="fact"><small>Départ avant</small><b>13:00</b></div>
+    <div class="fact wide" id="getting-in">
+      <small>Entrer dans l’appartement</small>
+      <b class="addrline">Quelqu’un vous accueillera avec les clés</b>
+      <p style="margin:6px 0 0">En général, c’est moi ou l’un de mes amis. Sonnez à votre arrivée : nous vous ouvrirons et vous ferons visiter l’appartement. L’arrivée se fait à partir de 14 h, ou à l’heure convenue dans notre conversation. Vous avez du retard ? Envoyez-moi un message.</p>
+    </div>
     <details class="fact wide getting" id="getting-here">
-      <summary><span><small>Adresse et accès</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Touchez pour voir l’entrée, le trajet depuis l’aéroport et le retour.</span></span></summary>
+      <summary><span><small>Adresse et accès</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Voir l’entrée et l’itinéraire</span></span></summary>
       <div class="gbody">
         <a class="mapsbtn" href="https://maps.google.com/?q=Dapperstraat+191%2C+1093+BS+Amsterdam" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
         <p class="hood">Le quartier s’appelle le Dapperbuurt, dans Amsterdam-Oost (Est).</p>
@@ -267,7 +274,7 @@ footer p{margin:6px 0}
     <details><summary>Lumière de la salle de bain</summary><div class="body"><ul><li>C’est un vieil interrupteur à cordon, typiquement néerlandais. Le cordon est à votre droite en entrant dans la salle de bain : tirez dessus pour allumer ou éteindre.</li></ul></div></details>
     <details><summary>Serviettes et literie</summary><div class="body"><ul><li>Vos serviettes sont sur le lit double. Il y en a d’autres dans la salle de bain, sous le lavabo.</li><li>Des oreillers et du linge de lit supplémentaires se trouvent dans le coffre du canapé.</li></ul></div></details>
     <details><summary>Canapé-lit et matelas gonflable</summary><div class="body"><ul><li>Le canapé se transforme en lit. <b>Demandez-moi une vidéo sur WhatsApp</b> pour savoir comment faire.</li><li>Pour 3 ou 4 personnes, il y a aussi un matelas gonflable dans le coffre du canapé. Branchez-le et il se gonfle en quelques minutes. Pour le dégonfler, c’est pareil.</li><li>Le dernier jour, merci de remettre le matelas comme et là où vous l’avez trouvé.</li></ul></div></details>
-    <details><summary>Chauffage</summary><div class="body"><ul><li>Le chauffage passe automatiquement à 19 °C en journée et à 15 °C la nuit.</li><li>Vous avez froid ? Il y a une couverture supplémentaire dans le placard, et une couche de plus sous votre pull aide beaucoup.</li><li>Pour chauffer plus vite, tournez la molette du thermostat au mur de la cuisine. La température augmente pendant une heure, puis revient toute seule.</li></ul></div></details>
+    <details><summary>Chauffage et radiateurs</summary><div class="body"><ul><li>Les radiateurs sont commandés par le thermostat au mur du salon. Ils ont aussi leurs propres boutons, mais vous n’avez pas besoin d’y toucher.</li><li>Le programme maintient l’appartement à 19 °C toute la journée et descend à 15 °C après minuit.</li><li><strong>Vous avez froid ?</strong> Tournez la molette du thermostat pour augmenter la température. Il fait plus chaud pendant quelques heures, puis le programme reprend. Vous pouvez l’augmenter à nouveau chaque fois que nécessaire.</li><li>Il y a aussi une couverture supplémentaire dans le placard.</li><li><strong>Pourquoi 19 °C ?</strong> Le chauffage coûte cher aux Pays-Bas, et ce sont les températures recommandées ici pour économiser l’énergie. Consultez les <a href="https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/" target="_blank" rel="noopener">conseils de Milieu Centraal</a>, l’organisme néerlandais d’information du public sur les économies d’énergie à la maison (en néerlandais).</li></ul></div></details>
     <details><summary>Poubelles</summary><div class="body"><ul><li>Sac plein ? Déposez-le dans l’un des conteneurs de la rue. Le plus proche est au coin, à gauche en sortant de l’immeuble, avec des instructions dessus.</li><li>Les sacs-poubelle neufs sont dans le placard de la cuisine, sous l’évier.</li></ul></div></details>
     <details><summary>Aspirateur robot</summary><div class="body"><ul><li>Vérifiez que le sol est sec et sans câbles, puis appuyez une fois sur le bouton du milieu. Il nettoie et retourne tout seul à sa base.</li></ul></div></details>
     <details><summary>Plantes</summary><div class="body"><ul><li>Ce serait super si vous pouviez arroser les plantes : une fois par semaine quand il fait froid, tous les jours quand il fait chaud.</li><li>Faites attention à mon grand cactus. Il a eu un accident avec un ancien invité et a besoin de ménagement.</li></ul></div></details>
@@ -277,7 +284,7 @@ footer p{margin:6px 0}
 
 <section id="rules">
   <h2>Règlement</h2>
-  <ul><li><strong>Interdiction de fumer à l’intérieur.</strong> Vous pouvez fumer sur les balcons, où vous trouverez des cendriers.</li><li><strong>Heures de calme</strong> de 22 h à 8 h, donc pas de musique forte à ce moment-là.</li><li><strong>Pas de fêtes ni d’événements.</strong></li><li><strong>Visiteurs :</strong> seuls les invités enregistrés peuvent séjourner. Vous prévoyez de recevoir quelqu’un ? Prévenez-moi à l’avance.</li><li><strong>Casse et pertes</strong> facturées via Airbnb : verres ou ustensiles de cuisine cassés au prix du magasin plus 20 € pour mon déplacement, et 80 € pour un jeu de clés perdu.</li><li><strong>Laissez le logement comme vous l’avez trouvé</strong> et je serai ravi. S’il est laissé en désordre, des frais de ménage de 70 € s’appliquent.</li></ul>
+  <ul><li><strong>Interdiction de fumer à l’intérieur.</strong> Vous pouvez fumer sur les balcons, où vous trouverez des cendriers.</li><li><strong>Heures de calme</strong> de 22 h à 8 h, donc pas de musique forte à ce moment-là.</li><li><strong>Pas de fêtes ni d’événements.</strong></li><li><strong>4 personnes maximum,</strong> enfants compris.</li><li><strong>Visiteurs :</strong> seuls les invités enregistrés peuvent séjourner. Vous prévoyez de recevoir quelqu’un ? Prévenez-moi à l’avance.</li><li><strong>Casse et pertes</strong> facturées via Airbnb : verres ou ustensiles de cuisine cassés au prix du magasin plus 20 € pour mon déplacement, et 80 € pour un jeu de clés perdu.</li><li><strong>Laissez le logement comme vous l’avez trouvé</strong> et je serai ravi. S’il est laissé en désordre, des frais de ménage de 70 € s’appliquent.</li></ul>
 </section>
 
 <section id="checkout">

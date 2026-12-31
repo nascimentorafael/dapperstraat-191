@@ -150,10 +150,12 @@ details.getting{padding:0}
 details.getting > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
 details.getting > summary::-webkit-details-marker{display:none}
 details.getting > summary > span{flex:1;min-width:0}
-details.getting > summary::after{content:"+";flex:0 0 auto;font:400 34px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:28px;text-align:center}
+details.getting > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 details.getting[open] > summary::after{content:"–"}
 details.getting .addrline{font:700 18px/1.25 "Bricolage Grotesque",sans-serif;margin:2px 0 3px;color:var(--ink)}
-details.getting .ghint{display:block;color:var(--muted);font-size:15px;line-height:1.35}
+details.getting .ghint{flex:0 0 auto;font:700 15px "Atkinson Hyperlegible",sans-serif;cursor:pointer;
+  background:var(--awning);color:#1c2626;border:0;border-radius:10px;padding:10px 14px;min-width:92px;display:inline-flex;align-items:center;margin-top:10px}
+details.getting[open] .ghint{display:none}
 .gbody{border-top:1px solid var(--line);padding:14px 16px 12px}
 .mapsbtn{display:block;text-align:center;background:var(--enamel);color:#fff !important;text-decoration:none;font-weight:700;
   border-radius:10px;padding:11px 14px}
@@ -192,13 +194,18 @@ footer p{margin:6px 0}
   </div>
   <div class="plate"><span class="inner"><span class="name">Dapperstraat 191</span><span class="district">Amsterdam Oost</span></span></div>
   <h1>Welcome home</h1>
-  <p class="lede">I hope you’ll like my apartment. Make yourself at home and open any cupboard you like: there are no secrets. Mi casa es tu casa for this period!</p>
+  <p class="lede">I hope you’ll like my apartment. Make yourself at home. Mi casa es tu casa for this period!</p>
 
   <div class="facts">
     <div class="fact"><small>Check-in from</small><b>14:00</b></div>
     <div class="fact"><small>Check-out by</small><b>13:00</b></div>
+    <div class="fact wide" id="getting-in">
+      <small>Getting in</small>
+      <b class="addrline">Someone will meet you with the keys</b>
+      <p style="margin:6px 0 0">Usually it’s me or one of my friends. Ring the bell when you arrive and we’ll let you in and show you around. Check-in is from 14:00, or at the time we agreed in our chat. Running late? Send me a message.</p>
+    </div>
     <details class="fact wide getting" id="getting-here">
-      <summary><span><small>Address and directions</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Tap for the entrance, directions from the airport and the way back.</span></span></summary>
+      <summary><span><small>Address and directions</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Entrance and directions</span></span></summary>
       <div class="gbody">
         <a class="mapsbtn" href="https://maps.google.com/?q=Dapperstraat+191%2C+1093+BS+Amsterdam" target="_blank" rel="noopener">Open in Google Maps</a>
         <p class="hood">The neighborhood is called the Dapperbuurt, in Amsterdam-Oost (East).</p>
@@ -267,7 +274,7 @@ footer p{margin:6px 0}
     <details><summary>Bathroom light</summary><div class="body"><ul><li>It’s a typical old Dutch pull string. You’ll find the string on your right as you enter the bathroom: pull it to switch the light on or off.</li></ul></div></details>
     <details><summary>Towels and bedding</summary><div class="body"><ul><li>Your towels are on top of the double bed. Extra towels are in the bathroom, below the sink.</li><li>Extra pillows and bedding are in the storage compartment of the sofa.</li></ul></div></details>
     <details><summary>Sofa bed and air mattress</summary><div class="body"><ul><li>The sofa turns into a bed. <b>Ask me on WhatsApp for a video</b> of how to do it.</li><li>For 3 or 4 people there is also an air mattress, in the sofa storage compartment. Plug it in and it inflates in a few minutes; deflating works the same way.</li><li>On your last day, please put the mattress back how and where you found it.</li></ul></div></details>
-    <details><summary>Heating</summary><div class="body"><ul><li>The heating goes to 19°C during the day and 15°C at night, automatically.</li><li>Cold? There’s an extra blanket in the closet, and an extra layer under your sweater helps a lot.</li><li>To warm up faster, turn the wheel on the thermostat on the kitchen wall. It raises the temperature for one hour, then goes back by itself.</li></ul></div></details>
+    <details><summary>Heating and radiators</summary><div class="body"><ul><li>The radiators are controlled by the thermostat on the living room wall. They have their own knobs too, but you don’t need to touch those.</li><li>The program keeps the apartment at 19°C all day and lowers it to 15°C after midnight.</li><li><strong>Cold?</strong> Turn the wheel on the thermostat up. It stays warmer for a few hours, then goes back to the program. You can turn it up again whenever you need to.</li><li>There’s also an extra blanket in the closet.</li><li><strong>Why 19°C?</strong> Heating is expensive in the Netherlands, and these are the temperatures recommended here for saving energy. Read the <a href="https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/" target="_blank" rel="noopener">advice from Milieu Centraal</a>, the Dutch public information organization for saving energy at home (in Dutch).</li></ul></div></details>
     <details><summary>Garbage</summary><div class="body"><ul><li>Full bag? Take it to one of the street bins. The closest one is at the corner, to the left as you leave the building; it has instructions on it.</li><li>New garbage bags are in the kitchen cupboard below the sink.</li></ul></div></details>
     <details><summary>Robot vacuum</summary><div class="body"><ul><li>Make sure the floor is dry and free of cables, then press the middle button once. It cleans and goes back to its base by itself.</li></ul></div></details>
     <details><summary>Plants</summary><div class="body"><ul><li>It would be great if you water the plants: once a week when it’s cold, every day when it’s hot.</li><li>Please be careful with my big cactus. He had an accident with a previous guest and needs some care.</li></ul></div></details>
@@ -277,7 +284,7 @@ footer p{margin:6px 0}
 
 <section id="rules">
   <h2>House rules</h2>
-  <ul><li><strong>No smoking inside.</strong> You can smoke on the balconies, where you’ll find ashtrays.</li><li><strong>Quiet hours</strong> are from 22:00 to 08:00, so no loud music then.</li><li><strong>No parties or events.</strong></li><li><strong>Visitors:</strong> only registered guests can stay. Planning to have someone over? Just let me know in advance.</li><li><strong>Breakages and losses</strong> are charged through Airbnb: broken glasses or kitchen items at shop price plus €20 for my trip to the shop, and €80 for a lost set of keys.</li><li><strong>Leave the place as you found it</strong> and I’ll be happy. If it’s left in a mess, a €70 cleaning fee applies.</li></ul>
+  <ul><li><strong>No smoking inside.</strong> You can smoke on the balconies, where you’ll find ashtrays.</li><li><strong>Quiet hours</strong> are from 22:00 to 08:00, so no loud music then.</li><li><strong>No parties or events.</strong></li><li><strong>Maximum 4 people,</strong> including children.</li><li><strong>Visitors:</strong> only registered guests can stay. Planning to have someone over? Just let me know in advance.</li><li><strong>Breakages and losses</strong> are charged through Airbnb: broken glasses or kitchen items at shop price plus €20 for my trip to the shop, and €80 for a lost set of keys.</li><li><strong>Leave the place as you found it</strong> and I’ll be happy. If it’s left in a mess, a €70 cleaning fee applies.</li></ul>
 </section>
 
 <section id="checkout">

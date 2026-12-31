@@ -150,10 +150,12 @@ details.getting{padding:0}
 details.getting > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
 details.getting > summary::-webkit-details-marker{display:none}
 details.getting > summary > span{flex:1;min-width:0}
-details.getting > summary::after{content:"+";flex:0 0 auto;font:400 34px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:28px;text-align:center}
+details.getting > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Bricolage Grotesque",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 details.getting[open] > summary::after{content:"–"}
 details.getting .addrline{font:700 18px/1.25 "Bricolage Grotesque",sans-serif;margin:2px 0 3px;color:var(--ink)}
-details.getting .ghint{display:block;color:var(--muted);font-size:15px;line-height:1.35}
+details.getting .ghint{flex:0 0 auto;font:700 15px "Atkinson Hyperlegible",sans-serif;cursor:pointer;
+  background:var(--awning);color:#1c2626;border:0;border-radius:10px;padding:10px 14px;min-width:92px;display:inline-flex;align-items:center;margin-top:10px}
+details.getting[open] .ghint{display:none}
 .gbody{border-top:1px solid var(--line);padding:14px 16px 12px}
 .mapsbtn{display:block;text-align:center;background:var(--enamel);color:#fff !important;text-decoration:none;font-weight:700;
   border-radius:10px;padding:11px 14px}
@@ -192,13 +194,18 @@ footer p{margin:6px 0}
   </div>
   <div class="plate"><span class="inner"><span class="name">Dapperstraat 191</span><span class="district">Amsterdam Oost</span></span></div>
   <h1>Bem-vindos a casa</h1>
-  <p class="lede">Espero que goste do meu apartamento. Sinta-se em casa e abra os armários que quiser: não há segredos. Mi casa es tu casa durante a sua estadia!</p>
+  <p class="lede">Espero que goste do meu apartamento. Sinta-se em casa. Mi casa es tu casa durante a sua estadia!</p>
 
   <div class="facts">
     <div class="fact"><small>Check-in a partir das</small><b>14:00</b></div>
     <div class="fact"><small>Check-out até às</small><b>13:00</b></div>
+    <div class="fact wide" id="getting-in">
+      <small>Entrar no apartamento</small>
+      <b class="addrline">Alguém vai recebê-lo com as chaves</b>
+      <p style="margin:6px 0 0">Normalmente sou eu ou um dos meus amigos. Toque à campainha quando chegar: abrimos-lhe a porta e mostramos-lhe o apartamento. O check-in é a partir das 14:00, ou à hora combinada na nossa conversa. Vai atrasar-se? Envie-me uma mensagem.</p>
+    </div>
     <details class="fact wide getting" id="getting-here">
-      <summary><span><small>Morada e como chegar</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Toque para ver a entrada, o caminho a partir do aeroporto e o regresso.</span></span></summary>
+      <summary><span><small>Morada e como chegar</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Ver entrada e direções</span></span></summary>
       <div class="gbody">
         <a class="mapsbtn" href="https://maps.google.com/?q=Dapperstraat+191%2C+1093+BS+Amsterdam" target="_blank" rel="noopener">Abrir no Google Maps</a>
         <p class="hood">O bairro chama-se Dapperbuurt e fica em Amsterdam-Oost (zona Este).</p>
@@ -267,7 +274,7 @@ footer p{margin:6px 0}
     <details><summary>Luz da casa de banho</summary><div class="body"><ul><li>É um típico interruptor holandês antigo, de cordão. O cordão está à sua direita quando entra na casa de banho: puxe-o para acender ou apagar a luz.</li></ul></div></details>
     <details><summary>Toalhas e roupa de cama</summary><div class="body"><ul><li>As suas toalhas estão em cima da cama de casal. Há toalhas extra na casa de banho, por baixo do lavatório.</li><li>Almofadas e roupa de cama extra estão no compartimento do sofá.</li></ul></div></details>
     <details><summary>Sofá-cama e colchão insuflável</summary><div class="body"><ul><li>O sofá transforma-se em cama. <b>Peça-me um vídeo no WhatsApp</b> a mostrar como se faz.</li><li>Para 3 ou 4 pessoas há também um colchão insuflável, no compartimento do sofá. Ligue-o à corrente e enche em poucos minutos. Para esvaziar é igual.</li><li>No último dia, volte a guardar o colchão como e onde o encontrou.</li></ul></div></details>
-    <details><summary>Aquecimento</summary><div class="body"><ul><li>O aquecimento fica automaticamente nos 19 °C durante o dia e nos 15 °C à noite.</li><li>Tem frio? Há um cobertor extra no armário, e uma camada extra por baixo da camisola ajuda muito.</li><li>Para aquecer mais depressa, rode o botão do termóstato na parede da cozinha. A temperatura sobe durante uma hora e depois volta ao normal sozinha.</li></ul></div></details>
+    <details><summary>Aquecimento e radiadores</summary><div class="body"><ul><li>Os radiadores são controlados pelo termóstato na parede da sala. Também têm botões próprios, mas não precisa de lhes mexer.</li><li>O programa mantém o apartamento nos 19 °C durante todo o dia e baixa para os 15 °C depois da meia-noite.</li><li><strong>Tem frio?</strong> Rode o botão do termóstato para aumentar a temperatura. Fica mais quente durante algumas horas e depois volta ao programa. Pode voltar a aumentá-la sempre que precisar.</li><li>Há também um cobertor extra no armário.</li><li><strong>Porquê 19 °C?</strong> O aquecimento é caro nos Países Baixos, e estas são as temperaturas recomendadas aqui para poupar energia. Leia os <a href="https://www.milieucentraal.nl/energie-besparen/duurzaam-verwarmen-en-koelen/bespaartips-verwarming/" target="_blank" rel="noopener">conselhos da Milieu Centraal</a>, a organização neerlandesa de informação ao público sobre poupança de energia em casa (em neerlandês).</li></ul></div></details>
     <details><summary>Lixo</summary><div class="body"><ul><li>Saco cheio? Leve-o a um dos contentores da rua. O mais próximo fica na esquina, à esquerda quando sai do prédio, e tem instruções.</li><li>Há sacos do lixo novos no armário da cozinha, por baixo do lava-loiça.</li></ul></div></details>
     <details><summary>Robô aspirador</summary><div class="body"><ul><li>Confirme que o chão está seco e sem cabos e carregue uma vez no botão do meio. Ele limpa e volta sozinho à base.</li></ul></div></details>
     <details><summary>Plantas</summary><div class="body"><ul><li>Seria ótimo se regasse as plantas: uma vez por semana quando está frio, todos os dias quando está calor.</li><li>Tenha cuidado com o meu cato grande. Teve um acidente com um hóspede anterior e precisa de algum cuidado.</li></ul></div></details>
@@ -277,7 +284,7 @@ footer p{margin:6px 0}
 
 <section id="rules">
   <h2>Regras da casa</h2>
-  <ul><li><strong>Proibido fumar dentro de casa.</strong> Pode fumar nas varandas, onde há cinzeiros.</li><li><strong>Horas de silêncio</strong> das 22:00 às 08:00, por isso nada de música alta nesse período.</li><li><strong>Não são permitidas festas nem eventos.</strong></li><li><strong>Visitas:</strong> só os hóspedes registados podem ficar. Quer receber alguém? Avise-me com antecedência.</li><li><strong>Danos e perdas</strong> são cobrados através do Airbnb: copos ou utensílios de cozinha partidos ao preço da loja mais 20 € pela minha ida à loja, e 80 € por um conjunto de chaves perdido.</li><li><strong>Deixe a casa como a encontrou</strong> e ficarei contente. Se ficar desarrumada, aplica-se uma taxa de limpeza de 70 €.</li></ul>
+  <ul><li><strong>Proibido fumar dentro de casa.</strong> Pode fumar nas varandas, onde há cinzeiros.</li><li><strong>Horas de silêncio</strong> das 22:00 às 08:00, por isso nada de música alta nesse período.</li><li><strong>Não são permitidas festas nem eventos.</strong></li><li><strong>Máximo de 4 pessoas,</strong> incluindo crianças.</li><li><strong>Visitas:</strong> só os hóspedes registados podem ficar. Quer receber alguém? Avise-me com antecedência.</li><li><strong>Danos e perdas</strong> são cobrados através do Airbnb: copos ou utensílios de cozinha partidos ao preço da loja mais 20 € pela minha ida à loja, e 80 € por um conjunto de chaves perdido.</li><li><strong>Deixe a casa como a encontrou</strong> e ficarei contente. Se ficar desarrumada, aplica-se uma taxa de limpeza de 70 €.</li></ul>
 </section>
 
 <section id="checkout">
