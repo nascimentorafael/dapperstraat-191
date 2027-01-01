@@ -115,6 +115,7 @@ nav.sections a{
 .wifi > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Fira Sans",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 .wifi[open] > summary::after{content:"–"}
 .wifi > summary > span{flex:1;min-width:0}
+.wifi > summary > .thumb{flex:0 0 46px;height:46px;border-radius:10px}
 .wifi .wname{display:block;font:700 22px/1.2 "Fira Sans",sans-serif}
 .wifi .whint{display:block;font-size:15px;line-height:1.35;margin-top:3px;color:var(--muted)}
 .wifi[open] .whint{display:none}
@@ -164,11 +165,14 @@ details.getting{padding:0}
 details.getting > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
 details.getting > summary::-webkit-details-marker{display:none}
 details.getting > summary > span{flex:1;min-width:0}
+details.getting > summary > .thumb{flex:0 0 46px;height:46px;border-radius:10px}
 details.getting > summary::after{content:"+";flex:0 0 auto;font:400 52px/1 "Fira Sans",sans-serif;color:var(--ink);opacity:.75;width:40px;text-align:center}
 details.getting[open] > summary::after{content:"–"}
 details.getting .addrline{font:700 18px/1.25 "Fira Sans",sans-serif;margin:2px 0 3px;color:var(--ink)}
 details.getting .ghint{flex:0 0 auto;font:700 15px "Fira Sans",sans-serif;cursor:pointer;
   background:var(--awning);color:#1c2626;border:0;border-radius:10px;padding:10px 14px;min-width:92px;display:inline-flex;align-items:center;margin-top:10px}
+@media (max-width:420px){details.getting .ghint{font-size:14px;padding-left:10px;padding-right:10px;white-space:nowrap}}
+@media (max-width:345px){details.getting .ghint{white-space:normal}}
 details.getting[open] .ghint{display:none}
 .gbody{border-top:1px solid var(--line);padding:14px 16px 12px}
 .mapsbtn{display:block;text-align:center;background:var(--enamel);color:#fff !important;text-decoration:none;font-weight:700;
@@ -230,7 +234,7 @@ header .band p.lede{color:#fff}
       <p style="margin:6px 0 0;font-size:15px;line-height:1.4">Normalmente sou eu ou um dos meus amigos. Vai atrasar-se? Envie-me uma mensagem.</p>
     </div>
     <details class="fact wide getting" id="getting-here">
-      <summary><span><small>Morada e como chegar</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Ver entrada e direções</span></span></summary>
+      <summary><span class="thumb" aria-hidden="true"><svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><rect width="96" height="96" fill="#cfe3c4"/><path d="M0 62c20-8 30 8 50 2s26-20 46-16v22c-18-4-26 12-46 16S18 78 0 84z" fill="#8fbfdc"/><path d="M-4 30L100 18M26 -4L40 100" fill="none" stroke="#fff" stroke-width="8"/><ellipse cx="50" cy="80" rx="12" ry="4" fill="#1c2626" opacity=".25"/><path d="M50 80C36 60 27 50 27 37a23 23 0 0 1 46 0c0 13-9 23-23 43z" fill="#c23f2e"/><circle cx="50" cy="37" r="9" fill="#fff"/></svg></span><span><small>Morada e como chegar</small><b class="addrline">Dapperstraat 191, 1093 BS Amsterdam</b><span class="ghint">Ver entrada e direções</span></span></summary>
       <div class="gbody">
         <a class="mapsbtn" href="https://maps.google.com/?q=Dapperstraat+191%2C+1093+BS+Amsterdam" target="_blank" rel="noopener">Abrir no Google Maps</a>
         <p class="hood">O bairro chama-se Dapperbuurt e fica em Amsterdam-Oost (zona Este).</p>
@@ -262,7 +266,7 @@ header .band p.lede{color:#fff}
       </div>
     </details>
     <details class="wifi" id="wifi">
-      <summary><span><span class="wname">Wi-Fi</span><span class="whint">Toque para ver a rede e a palavra-passe</span></span></summary>
+      <summary><span class="thumb" aria-hidden="true"><svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"><rect width="96" height="96" fill="#244b94"/><g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M18 42a43 43 0 0 1 60 0"/><path d="M30 55a26 26 0 0 1 36 0"/></g><circle cx="48" cy="71" r="7" fill="#fff"/></svg></span><span><span class="wname">Wi-Fi</span><span class="whint">Toque para ver a rede e a palavra-passe</span></span></summary>
       <div class="wbody">
     <div class="cred">
       <div><small>Rede</small><code id="ssid">KPN936C46</code></div>
